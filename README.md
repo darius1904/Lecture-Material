@@ -4,27 +4,24 @@
 [![PDFs](https://github.com/Simulation-Software-Engineering/lecture-materials/actions/workflows/create-pdfs-from-markdown.yml/badge.svg)](https://github.com/Simulation-Software-Engineering/Lecture-Material/actions/workflows/create-pdfs-from-markdown.yml)
 [![CC BY 4.0][cc-by-shield]][cc-by]
 
-Material of the Simulation Software Engineering lecture. There are different ways how to get an overview:
+This fork collects course notes and exercises on developing, testing, and sharing simulation software. Start with the [local timetable](timetable.md) for the course sequence or choose a chapter below.
 
-- Look at `timetable.md` of the [current course](https://github.com/Simulation-Software-Engineering/Lecture-Material/blob/main/timetable.md) or [a previous course](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/00_organization/wt2425/timetable.md), or
-- Look at the `README.md` files of each chapter / folder.
-
-Please note that we update the material over the course of each semester.
+The [upstream course](https://github.com/Simulation-Software-Engineering/Lecture-Material) changes each semester. This copy also includes the [winter 2024–25 schedule](00_organization/wt2425/timetable.md). See the [contribution guide](CONTRIBUTING.md) before proposing edits.
 
 ## List of Chapters
 
-1. [Version Control](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/01_version_control)
-2. [Virtualization and Containers](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/02_virtualization_and_containers)
-3. [Building and Packaging](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/03_building_and_packaging)
-4. [Documentation](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/04_documentation)
-5. [Testing and CI](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/05_testing_and_ci)
-6. [Miscellaneous](https://github.com/Simulation-Software-Engineering/Lecture-Material/tree/main/06_miscellaneous)
+1. [Version Control](01_version_control)
+2. [Virtualization and Containers](02_virtualization_and_containers)
+3. [Building and Packaging](03_building_and_packaging)
+4. [Documentation](04_documentation)
+5. [Testing and CI](05_testing_and_ci)
+6. [Miscellaneous](06_miscellaneous)
 
 ## Linting
 
 The markdown files can be checked using [markdownlint](https://github.com/markdownlint/markdownlint/). Once the linter is installed, run it locally from the root of this repository using
 
-```
+```sh
 mdl .
 ```
 
